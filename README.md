@@ -22,6 +22,7 @@ See conf/machine/ for the complete, up-to-date list of machine definitions. Mach
 
 - `bitbake` : https://git.yoctoproject.org/bitbake
 - `meta-yocto` : https://git.yoctoproject.org/meta-yocto
+- `core` : https://git.yoctoproject.org/meta-openembedded
 
 ## Contributing
 

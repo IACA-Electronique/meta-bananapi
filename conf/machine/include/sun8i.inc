@@ -1,0 +1,4 @@
+SOC_FAMILY = "sun8i"
+
+require conf/machine/include/sunxi.inc
+require conf/machine/include/arm/armv7a/tune-cortexa7.inc

@@ -18,7 +18,11 @@ This layer provides machine definitions, board support packages, device trees, a
 
 | Board name | Support state | Tested | Notes |
 |---|---|---|---|
-| [Banana Pi M2 Ultra](https://docs.banana-pi.org/en/BPI-M2_Ultra/BananaPi_BPI-M2_Ultra) | ✅️ Supported | ✅️ Yes | - |
+| [Banana Pi M2 Ultra](https://docs.banana-pi.org/en/BPI-M2_Ultra/BananaPi_BPI-M2_Ultra) | **✅️ Supported** | ✅️ Yes | - |
+| [Banana Pi M2 Plus](https://docs.banana-pi.org/en/BPI-M2_Plus/BananaPi_BPI-M2_Plus) | *On the roadmap* | - | - |
+| [Banana Pi M2 Berry](https://docs.banana-pi.org/en/BPI-M2_Berry/BananaPi_BPI-M2_Berry) | *On the roadmap* | - | - |
+| [Banana Pi M2 Zero](https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero) | *On the roadmap* | - | - |
+| [Banana Pi M1](https://docs.banana-pi.org/en/BPI-M1/BananaPi_BPI-M1) | *On the roadmap* | - | - |
 
 ## Dependencies
 

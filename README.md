@@ -16,7 +16,9 @@ This layer provides machine definitions, board support packages, device trees, a
 
 ## Supported boards
 
-See conf/machine/ for the complete, up-to-date list of machine definitions. Machines follow the `bananapi-<board>` naming convention.
+| Board name | Support state | Tested | Notes |
+|---|---|---|---|
+| [Banana Pi M2 Ultra](https://docs.banana-pi.org/en/BPI-M2_Ultra/BananaPi_BPI-M2_Ultra) | ✅️ Supported | ✅️ Yes | - |
 
 ## Dependencies
 

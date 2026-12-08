@@ -12,7 +12,7 @@ This layer provides machine definitions, board support packages, device trees, a
 | Layer type | BSP (Board Support Package) |
 | Maintainer | Julien FAURE |
 | License | MIT |
-| Yocto compatibility | `scarthgap` : Yocto Project 5.0 (LTS) |
+| Yocto compatibility | `wrynose` : Yocto Project 6.0 (LTS) |
 
 ## Supported boards
 

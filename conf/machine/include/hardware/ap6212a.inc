@@ -3,6 +3,7 @@
 
 MACHINE_EXTRA_RRECOMMENDS:append = " kernel-module-brcmfmac kernel-module-hci-uart"
 MACHINE_EXTRA_RDEPENDS:append = " linux-firmware-bcm43430 armbian-firmware-ap6212"
+MACHINE_ESSENTIAL_EXTRA_RDEPENDS:append = " linux-firmware-bcm43430 armbian-firmware-ap6212"
 
 MACHINE_FEATURES:append = " bluetooth wifi"
 

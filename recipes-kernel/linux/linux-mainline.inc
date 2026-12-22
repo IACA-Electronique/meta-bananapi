@@ -30,8 +30,12 @@ SRC_URI = "https://www.kernel.org/pub/linux/kernel/v${KRELEASE}.x/linux-${PV}.ta
 	   file://sunxi-kmeta;type=kmeta;name=sunxi-kmeta;destsuffix=sunxi-kmeta \
 "
 
-SRC_URI:append:bananapi-m2-ultra = " \
+SRC_URI:append:sun8i = " \
     file://axp20x.cfg \
+    file://cam.cfg \
+"
+
+SRC_URI:append:bananapi-m2-ultra = " \
     file://patches/0007-drivers-mmc-host-sunxi-mmc-fix-banana-m2-ultra-emmc.patch \
 "
 

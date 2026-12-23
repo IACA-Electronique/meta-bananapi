@@ -18,3 +18,6 @@ EXTRA_OEMAKE:append:sunxi = ' HOSTLDSHARED="${BUILD_CC} -shared ${BUILD_LDFLAGS}
 do_compile:append:sunxi() {
     ${UBOOT_MKIMAGE} -C none -A arm -T script -d ${UNPACKDIR}/boot.cmd ${UNPACKDIR}/${UBOOT_ENV_BINARY}
 }
+
+FILESEXTRAPATHS:prepend:bananapi-m2-ultra := "${THISDIR}/files/bananapi-m2-ultra:"
+FILESEXTRAPATHS:prepend:bananapi-m2plus   := "${THISDIR}/files/bananapi-m2plus:"

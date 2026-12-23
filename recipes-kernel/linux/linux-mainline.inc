@@ -32,6 +32,7 @@ SRC_URI = "https://www.kernel.org/pub/linux/kernel/v${KRELEASE}.x/linux-${PV}.ta
 
 SRC_URI:append:sun8i = " \
     file://axp20x.cfg \
+    file://otg_mass_storage_gadget.cfg \
     file://cam.cfg \
 "
 

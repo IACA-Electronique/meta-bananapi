@@ -30,14 +30,18 @@ SRC_URI = "https://www.kernel.org/pub/linux/kernel/v${KRELEASE}.x/linux-${PV}.ta
 	   file://sunxi-kmeta;type=kmeta;name=sunxi-kmeta;destsuffix=sunxi-kmeta \
 "
 
-SRC_URI:append:sun8i = " \
-    file://axp20x.cfg \
-    file://otg_mass_storage_gadget.cfg \
-    file://cam.cfg \
-"
+FILES_${KERNEL_PACKAGE_NAME}-base:append = " ${nonarch_base_libdir}/modules/${KERNEL_VERSION}/modules.builtin.modinfo"
 
+# **********************************************************************************************************************
+
+# Requiered features
+SRC_URI:append:sun8i = " file://axp20x.cfg"
+
+# Optionnal features
+SRC_URI:append:sun8i = " ${@bb.utils.contains('MACHINE_FEATURES', 'otg-mass-storage', 'file://otg_mass_storage_gadget.cfg', '', d)}"
+SRC_URI:append:sun8i = " ${@bb.utils.contains('MACHINE_FEATURES', 'cam', 'file://cam.cfg', '', d)}"
+
+# Patches
 SRC_URI:append:bananapi-m2-ultra = " \
     file://patches/0007-drivers-mmc-host-sunxi-mmc-fix-banana-m2-ultra-emmc.patch \
 "
-
-FILES_${KERNEL_PACKAGE_NAME}-base:append = " ${nonarch_base_libdir}/modules/${KERNEL_VERSION}/modules.builtin.modinfo"

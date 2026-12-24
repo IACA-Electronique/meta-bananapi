@@ -21,3 +21,4 @@ do_compile:append:sunxi() {
 
 FILESEXTRAPATHS:prepend:bananapi-m2-ultra := "${THISDIR}/files/bananapi-m2-ultra:"
 FILESEXTRAPATHS:prepend:bananapi-m2plus   := "${THISDIR}/files/bananapi-m2plus:"
+FILESEXTRAPATHS:prepend:bananapi-m2-zero   := "${THISDIR}/files/bananapi-m2-zero:"
